@@ -98,3 +98,4 @@
 - GitHub: AhmedBouamoud/Mdrsti
 - Push يتطلب توكن المستخدم (يُستخدم مؤقتاً ثم يُحذف فوراً من الـ remote URL)
 - Branch الرئيسي: main
+- tatabbu3.js = عداد زيارات مجهول (31 دجنبر 2026، طلب الأستاذ «تتبع موقعي») لصفحتي index.html وmadrasati.html، يكتب في Supabase «ijtimaiyat» (durus_collect) وتظهر أرقامه في https://lawha.durus-ijtimaiyat.pages.dev تبويب «موقعي». منصة جديدة في الصفحة = أضفها في MAP هنا وفي setup.sql وapp.js بالفرع lawha من durus-ijtimaiyat
